@@ -35,7 +35,7 @@ setup(
         "requests>=2.32.4",
         "uvicorn>=0.15.0",
         "mcp>=1.9.4",
-        "smolagents[openai]==1.15.0",
+        "smolagents[openai]==1.25.0",
         "openai==1.91.0",
         "gradio-modal==0.0.4",
         "prompt-toolkit==3.0.51",
